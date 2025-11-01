@@ -1,0 +1,5 @@
+{
+  "name": "DINO AI CineFrame",
+  "description": "Upload an image and apply various cinematic camera angles and composition rules to generate a new, stylized version of your photo using AI.",
+  "requestFramePermissions": []
+}
